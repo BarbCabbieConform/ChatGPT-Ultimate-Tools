@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/barbcabbieconform/chatgpt-ultimate-tools/releases/download/V1.2/ChatGPT-Ultimate-Tools.zip">
+  <a href="https://github.com/barbcabbieconform/chatgpt-ultimate-tools/releases/download/V1.3/ChatGPT-Ultimate-Tools.zip">
     <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-10a37f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" height="58" />
   </a>
 </p>
